@@ -14,7 +14,7 @@ export default function BookingHistory() {
   useEffect(() => {
     const fetchHistory = async () => {
       if (!user) return;
-      const { data, error } = await supabase
+      const { data } = await supabase
         .from('bookings')
         .select('*')
         .eq('user_id', user.id)

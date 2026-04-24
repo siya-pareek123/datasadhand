@@ -11,8 +11,8 @@ import { startTrackingSimulation } from '@/services/trackingService';
 export default function TrackingPage() {
   const { bookingId } = useParams();
   const navigate = useNavigate();
-  const { status, setStatus, setProviderInfo, setProviderLocation, setEta, resetTracking, providerInfo, eta } = useTrackingStore();
-  const [loading, setLoading] = useState(true);
+  const { status, setStatus, setProviderInfo, setProviderLocation, resetTracking, providerInfo, eta } = useTrackingStore();
+  const [, setLoading] = useState(true);
   const [showChat, setShowChat] = useState(false);
 
   useEffect(() => {
@@ -23,7 +23,7 @@ export default function TrackingPage() {
 
     // 1. Fetch initial booking state
     const fetchInitialState = async () => {
-      const { data, error } = await supabase
+      const { data } = await supabase
         .from('bookings')
         .select(`
           *,

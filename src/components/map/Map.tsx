@@ -8,7 +8,6 @@ import { useEffect } from 'react';
 // Icons
 import markerIcon from 'leaflet/dist/images/marker-icon.png';
 import markerShadow from 'leaflet/dist/images/marker-shadow.png';
-import providerIconImg from 'lucide-react/dist/esm/icons/truck'; // Fallback icon
 
 const providerIcon = L.divIcon({
   html: `<div class="bg-blue-600 p-2 rounded-full shadow-lg border-2 border-white text-white">

@@ -13,7 +13,7 @@ export const createBooking = async (bookingData: any) => {
   return data;
 };
 
-export const startTrackingSimulation = (bookingId: string) => {
+export const startTrackingSimulation = (_bookingId: string) => {
   const { setStatus, setProviderLocation, setProviderInfo, setEta } = useTrackingStore.getState();
   const { addNotification } = useNotificationStore.getState();
 
